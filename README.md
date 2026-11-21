@@ -15,6 +15,16 @@
 
 정확히 **50문항 = 일상 콤보 30 + 역할극 콤보 12 + 비교·트렌드 8**입니다. 모의고사는 같은 문항의 재배열이며 새 15문항이 아닙니다. 별도로 짧은 자기소개 워밍업 예시가 있습니다.
 
+## 영어와 한국어를 나란히 보는 방법
+
+50문항의 **기본 답변과 확장 문장**은 왼쪽 영어·오른쪽 한국어 표로 정리했습니다. 한 줄이 한 문장에 대응하며, 확장 문장은 뜻이 이어지는 경우 한 묶음으로 표시했습니다. 암기 카드의 힌트를 펼치면 첫 문장도 두 언어로 비교할 수 있습니다.
+
+1. 두 열을 함께 읽고 문장의 뜻을 이해합니다.
+2. 영어 열을 가리고 한국어만 보며 영어로 말합니다.
+3. 원문을 확인한 뒤 표를 가리고 핵심어 네 개만으로 다시 답합니다.
+
+휴대전화에서는 화면을 가로로 돌리면 긴 문장을 비교하기 편합니다. 한국어 번역은 자연스러운 뜻풀이이며, 창작 사례를 실제 경험으로 바꾸는 것은 아닙니다.
+
 ## 개인화에 사용한 정보
 
 - 현재 무직, 하루 공부 약 1시간. 질문 이해·문장 만들기·과거시제가 어려움.
@@ -145,7 +155,13 @@ ACTFL은 OPIc을 암기한 연설의 재현을 평가하는 시험으로 설명�
 
 ## 자기소개 워밍업 · 50문항에 미포함
 
-> Hi, I live in Hwaseong, and I am not working at the moment. In my free time, I enjoy walking in a nearby park, jogging, and listening to music. At home, I like relaxing on the sofa or studying on my computer. I also enjoy spending time with my family and my boyfriend. Today, I would like to share a few things about my everyday life.
+| 영어 | 한국어 |
+| --- | --- |
+| Hi, I live in Hwaseong, and I am not working at the moment. | 안녕하세요, 저는 화성에 살고 있고 현재는 일을 하고 있지 않아요. |
+| In my free time, I enjoy walking in a nearby park, jogging, and listening to music. | 여가 시간에는 근처 공원에서 산책하거나 조깅하고, 음악 듣는 것을 좋아해요. |
+| At home, I like relaxing on the sofa or studying on my computer. | 집에서는 소파에서 쉬거나 컴퓨터로 공부하는 것을 좋아해요. |
+| I also enjoy spending time with my family and my boyfriend. | 가족과 남자친구와 함께 시간을 보내는 것도 좋아해요. |
+| Today, I would like to share a few things about my everyday life. | 오늘은 제 일상에 관해 몇 가지 이야기하고 싶어요. |
 
 새 신상 정보를 추가할 필요는 없습니다. 자기소개에 시간을 많이 쓰기보다 주요 질문을 연습하세요.
 
