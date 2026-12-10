@@ -1177,7 +1177,6 @@ render();
 <script>
 /* 오픽 AL 퀘스트 전용: 탭·필터와 상관없이 전체 스크립트 검색 → 해당 탭으로 이동 → 보던 탭·위치로 복귀 */
 (function(){
-  var AUDIO = 'https://claude.ai/artifact/FjDc5c28Eg1ndkCkGyEu9q';
   var TABN = {plan:'전략', story:'스토리', combo:'콤보', rp:'롤플'};
   var CFN = {survey:'내 서베이', all:'전체 설문', dolbal:'돌발', adv:'AL·트렌드'};
   var VIEWS = [
@@ -1212,8 +1211,6 @@ render();
     bottom: 62,
     placeholder: '키워드 (예: 카페, 시제, 은행, AI)',
     items: index,
-    extra: [{ label: '오디오 플레이어 — 스크립트를 읽어 주는 듣기', href: AUDIO,
-      text: '듣기 리스닝 오디오 음성 mp3 읽어주기 읽어 주는 스크립트 섀도잉 listening audio player 플레이어' }],
     snapshot: function(){
       return { tab:tab, comboF:comboF, catF:catF, qF:qF, mode:mode,
         open: [].map.call(document.querySelectorAll('#app details[open] .tname'), function(e){ return e.textContent; }) };
@@ -1226,14 +1223,6 @@ render();
       });
     }
   });
-  /* 머리글에 듣기 바로가기 */
-  var hd = document.querySelector('header .hd');
-  if (hd && !document.getElementById('go-audio')){
-    var a = document.createElement('a'); a.id = 'go-audio'; a.href = AUDIO; a.target = '_blank'; a.rel = 'noopener';
-    a.textContent = '듣기'; a.setAttribute('aria-label', '스크립트를 읽어 주는 오디오 플레이어 열기 (새 창)');
-    a.style.cssText = 'font:600 13px var(--f-body);color:var(--accent);border:1px solid var(--accent);border-radius:8px;padding:4px 10px;text-decoration:none;white-space:nowrap';
-    hd.appendChild(a);
-  }
 })();
 </script>
 <!--/findkit-->
